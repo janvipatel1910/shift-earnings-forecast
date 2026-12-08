@@ -1,0 +1,21 @@
+employee_id,role,hourly_rate,contract_hours_per_week
+E001,Team Member,12.5,16
+E002,Team Leader,13.5,20
+E003,Team Member,12.5,16
+E004,Team Member,12.5,16
+E005,Team Member,12.5,16
+E006,Team Member,12.5,20
+E007,Team Member,12.5,16
+E008,Team Member,12.5,37.5
+E009,Team Member,12.5,30
+E010,Team Leader,13.5,16
+E011,Team Leader,13.5,20
+E012,Team Member,12.5,30
+E013,Team Member,12.5,20
+E014,Duty Manager,15.0,30
+E015,Team Member,12.5,37.5
+E016,Team Member,12.5,30
+E017,Team Member,12.5,16
+E018,Team Leader,13.5,16
+E019,Duty Manager,15.0,37.5
+E020,Team Member,12.5,30
